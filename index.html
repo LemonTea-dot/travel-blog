@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--a.Homepage-->
+    <!--headline-->
+    <h1 style="color: crimson;">Travel Blog</h1>
+
+    <!--buttons-->
+    <button class="circle-btn num1" onclick="showDest1()">1</button>
+    <button class="circle-btn num2" onclick="showDest2()">2</button>
+    <button class="circle-btn num3" onclick="showDest3()">3</button>
+    <button class="circle-btn num4" onclick="showDest4()">4</button>
+    <hr>
+
+    <div id="destdisplay"></div>
+
+    <!--button functions-->
+    <script>
+        function showDest1(){
+            document.getElementById("destdisplay").innerHTML= `
+            <h2 class="dest1">Destination 1: Europe</h2>
+            <ol>
+                <li>France</li>
+                    <ul>
+                        <li>Paris</li>
+                        <li>Nice</li>
+                        <li>Marseille</li>
+                    </ul>
+                <li>Italy</li>
+                    <ul>
+                        <li>Rome</li>
+                        <li>Florence</li>
+                        <li>Venice</li>
+                    </ul>
+                <li>Greece</li>
+                    <ul>
+                        <li>Athens</li>
+                        <li>Thessaloniki</li>
+                        <li>Santorini</li>
+                    </ul>
+            </ol>
+             `; 
+             }
+    </script>
+
+    <script>
+        function showDest2(){
+            document.getElementById("destdisplay").innerHTML=`
+            <h2 class="dest2">Destination 2: Aisa</h2>
+            <ol>
+                <li>Japan</li>
+                    <ul>
+                        <li>Tokyo</li>
+                        <li>Kyoto</li>
+                        <li>Osaka</li>
+                    </ul>
+
+                <li>China</li>
+                    <ul>
+                        <li>Beijing</li>
+                        <li>Shanghai</li>
+                        <li>Xi'an</li>
+                    </ul>
+
+                <li>India</li>
+                    <ul>
+                        <li>New Delhi</li>
+                        <li>Mumbai</li>
+                        <li>Jaipur</li>
+                    </ul>
+            </ol>
+            `;
+        }
+    </script>
+
+    <script>
+        function showDest3(){
+            document.getElementById("destdisplay").innerHTML=`
+            <h2 class="dest3">Destination 3: America</h2>
+            <ol>
+                <li>USA</li>
+                    <ul>
+                        <li>New York City</li>
+                        <li>Los Angeles</li>
+                        <li>Chicago</li>
+                    </ul>
+
+                <li>Brazil</li>
+                    <ul>
+                        <li>Rio de Janeiro</li>
+                        <li>São Paulo</li>
+                        <li>Salvador</li>
+                    </ul>
+
+                <li>Canada</li>
+                    <ul>
+                        <li>Toronto</li>
+                        <li>Vancouver</li>
+                        <li>Montreal</li>
+                    </ul>
+            </ol>
+            `;
+        }
+    </script>
+
+    <script>
+        function showDest4(){
+            document.getElementById("destdisplay").innerHTML=`
+            <h2 class="dest4">Destination 4: Africa</h2>
+            <ol>
+                <li>South Africa</li>
+                    <ul>
+                        <li>Cape Town</li>
+                        <li>Johannesburg</li>
+                        <li>Durban</li>
+                    </ul>
+
+                <li>Egypt</li>
+                    <ul>
+                        <li>Cairo</li>
+                        <li>Luxor</li>
+                        <li>Sharm El Sheikh</li>
+                    </ul>
+
+                <li>Morocco</li>
+                    <ul>
+                        <li>Marrakech</li>
+                        <li>Casablanca</li>
+                        <li>Fez</li>
+                    </ul>
+            </ol>
+            `;
+        }
+    </script>
+
+
+<!--for buttons style-->
+<style> 
+    .circle-btn {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        margin: 20px; 
+    }
+    .num1 { background-color: #2cd1ce; }
+    .num2 { background-color: #f099c7; }
+    .num3 { background-color: #66f3a5; }
+    .num4 { background-color: #e39ef7
+; }
+
+    /* Number button hover effect */
+    .circle-btn {
+        transition: transform 0.3s, opacity 0.3s; /* Smooth transition */
+    }
+
+    .circle-btn:hover {
+        transform: scale(1.1); /* Slightly enlarge the button */
+        opacity: 0.8;          /* Make it slightly transparent */
+        box-shadow: 0px 4px 8px rgba(0,0,0,0.2); /* Add a subtle shadow */
+    }
+
+    /* Style for the main headings (Continents) */
+    #destdisplay .dest1 {
+        color: #2cd1ce; 
+        padding-bottom: 10px;
+    }
+    #destdisplay .dest2 {
+        color: #f099c7; 
+        padding-bottom: 10px;
+    }
+    #destdisplay .dest3 {
+        color: #66f3a5; 
+        padding-bottom: 10px;
+    }
+    #destdisplay .dest4 {
+        color: #e39ef7; 
+        padding-bottom: 10px;
+    }
+
+    /* Style for the first list items (Countries) */
+    #destdisplay ol > li {
+        color: #f4800b; /* Orange for countries */
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    /* Style for the nested sub-list items (Cities) */
+    #destdisplay ul li {
+        color: #ff039a; /* Grey for cities */
+        font-weight: normal;
+        margin-top: 5px;
+        }
+</style>
+
+<!--b.Travel Stories-->
+<h1 style="color: crimson;">Travel Destinations</h1>
+<table border="1" style="background-color: ;">
+    <tr>
+        <th>Destination</th>
+        <th>Attraction</th>
+    </tr>
+
+    <tr>
+        <td>Paris</td>
+        <td>
+            <a href="#paris" id="paris" >
+                <img src="paris.JPG" width="150">
+            </a>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Rome</td>
+        <td>
+            <a href="#rome" id="rome">
+                <img src="Rome.JPG" width="150">
+            </a>
+        </td>
+    </tr>
+    
+    <tr>
+        <td>New York</td>
+        <td>
+            <a href="#newyork" id="newyork">
+                <img src="NewYork.JPG" width="150">
+            </a>
+        </td>
+    </tr>
+</table>
+<br>
+
+<!--bottom sections-->
+<h2 id="paris">Paris - Eiffel Tower</h2>
+<p>The Eiffel Tower is one of the most famous landmarks in the world.</p>
+<hr>
+
+<h2 id="rome">Rome - Colosseum</h2>
+<p>The Colosseum is an ancient amphitheater in Rome.</p>
+<hr>
+
+<h2 id="newyork">New York - Statue of Liberty</h2>
+<p>The Statue of Liberty is a symbol of freedom in the USA.</p>
+<hr>
+
+<!--CSS Exercise-->
+<style>
+        /* Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 20px auto;
+        }
+
+        th {
+            background-color: #fbabd8;
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+            padding: 10px;
+            border: 2px solid #fa3b3b;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border: 2px solid #989efa;
+        }
+
+        /* Alternating row colors */
+        tr:nth-child(even) {
+            background-color: #bfd6f6;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #e2ebff;
+        }
+
+        /* Image styling */
+        img {
+            width: 150px;
+            transition: 0.3s;
+        }
+
+        /* Hover effect */
+        img:hover {
+            opacity: 0.6;
+        }
+
+        table {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        table {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+
+</body>
+</html>
